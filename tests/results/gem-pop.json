@@ -1,0 +1,1856 @@
+{
+ "format": "duckies-playtest/1",
+ "kind": "unit",
+ "playable": "gem-pop",
+ "name": "Gem Pop",
+ "commit": "9925e2b",
+ "ranAt": "2026-12-19T14:57:51.119Z",
+ "seconds": 65.2,
+ "source": "tests/run-unit.mjs (node, test hook v1)",
+ "passed": 7,
+ "failed": 0,
+ "rules": [
+  {
+   "rule": "BR1",
+   "title": "At least 3 interactions before the end",
+   "result": "pass",
+   "detail": "casual 7.75 shots a game, random 8.4"
+  },
+  {
+   "rule": "BR4",
+   "title": "Win, near miss and loss all happen",
+   "result": "pass",
+   "detail": "wins 82, near misses 66, plain losses 19"
+  },
+  {
+   "rule": "T1",
+   "title": "A good player wins in 2-5 shots",
+   "result": "pass",
+   "detail": "expert won 3/3, 2 shots to win"
+  },
+  {
+   "rule": "T2",
+   "title": "About half of casual players win (0.2-0.65), most losses are near misses (0.5+)",
+   "result": "pass",
+   "detail": "casual win 60%, near misses 100% of losses (targets from defaults (no request spec))"
+  },
+  {
+   "rule": "D9",
+   "title": "The board never gets stuck",
+   "result": "pass",
+   "detail": "0 stuck in 185 games"
+  },
+  {
+   "rule": "E2",
+   "title": "The end card comes by itself after every finished game",
+   "result": "pass",
+   "detail": "0 finished games without a card"
+  },
+  {
+   "rule": "D7",
+   "title": "Refused aims are refused, and players still get a shot in",
+   "result": "pass",
+   "detail": "sloppy 12.37 refused aims a game, random 4.13"
+  }
+ ],
+ "players": {
+  "random": {
+   "about": "Taps any duck and flings it anywhere; half its aims are ones the game refuses",
+   "patience": null,
+   "games": [
+    {
+     "seed": 1000,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 1,
+     "seconds": 29.6,
+     "card": true
+    },
+    {
+     "seed": 1001,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 5,
+     "seconds": 26.7,
+     "card": true
+    },
+    {
+     "seed": 1002,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 3,
+     "seconds": 24.7,
+     "card": true
+    },
+    {
+     "seed": 1003,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 4,
+     "seconds": 26.1,
+     "card": true
+    },
+    {
+     "seed": 1004,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 7,
+     "seconds": 27.1,
+     "card": true
+    },
+    {
+     "seed": 1005,
+     "outcome": "win",
+     "near": null,
+     "shots": 9,
+     "invalid": 1,
+     "seconds": 26.2,
+     "card": true
+    },
+    {
+     "seed": 1006,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 2,
+     "seconds": 23.2,
+     "card": true
+    },
+    {
+     "seed": 1007,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 5,
+     "seconds": 27.5,
+     "card": true
+    },
+    {
+     "seed": 1008,
+     "outcome": "win",
+     "near": null,
+     "shots": 9,
+     "invalid": 4,
+     "seconds": 22.8,
+     "card": true
+    },
+    {
+     "seed": 1009,
+     "outcome": "win",
+     "near": null,
+     "shots": 6,
+     "invalid": 2,
+     "seconds": 16.1,
+     "card": true
+    },
+    {
+     "seed": 1010,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 10,
+     "seconds": 30.9,
+     "card": true
+    },
+    {
+     "seed": 1011,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 2,
+     "seconds": 22.8,
+     "card": true
+    },
+    {
+     "seed": 1012,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 1,
+     "seconds": 28.3,
+     "card": true
+    },
+    {
+     "seed": 1013,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 7,
+     "seconds": 31.2,
+     "card": true
+    },
+    {
+     "seed": 1014,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 6,
+     "seconds": 32.7,
+     "card": true
+    },
+    {
+     "seed": 1015,
+     "outcome": "win",
+     "near": null,
+     "shots": 9,
+     "invalid": 4,
+     "seconds": 23.1,
+     "card": true
+    },
+    {
+     "seed": 1016,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 4,
+     "seconds": 22.3,
+     "card": true
+    },
+    {
+     "seed": 1017,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 12,
+     "seconds": 27.9,
+     "card": true
+    },
+    {
+     "seed": 1018,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 5,
+     "seconds": 26.3,
+     "card": true
+    },
+    {
+     "seed": 1019,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 2,
+     "seconds": 26.8,
+     "card": true
+    },
+    {
+     "seed": 1020,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 4,
+     "seconds": 24.5,
+     "card": true
+    },
+    {
+     "seed": 1021,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 7,
+     "seconds": 26.6,
+     "card": true
+    },
+    {
+     "seed": 1022,
+     "outcome": "win",
+     "near": null,
+     "shots": 5,
+     "invalid": 3,
+     "seconds": 16.3,
+     "card": true
+    },
+    {
+     "seed": 1023,
+     "outcome": "win",
+     "near": null,
+     "shots": 6,
+     "invalid": 4,
+     "seconds": 19.6,
+     "card": true
+    },
+    {
+     "seed": 1024,
+     "outcome": "win",
+     "near": null,
+     "shots": 6,
+     "invalid": 3,
+     "seconds": 20,
+     "card": true
+    },
+    {
+     "seed": 1025,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 6,
+     "seconds": 30.9,
+     "card": true
+    },
+    {
+     "seed": 1026,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 3,
+     "seconds": 29.3,
+     "card": true
+    },
+    {
+     "seed": 1027,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 3,
+     "seconds": 27.4,
+     "card": true
+    },
+    {
+     "seed": 1028,
+     "outcome": "win",
+     "near": null,
+     "shots": 6,
+     "invalid": 2,
+     "seconds": 24.8,
+     "card": true
+    },
+    {
+     "seed": 1029,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 8,
+     "seconds": 28.5,
+     "card": true
+    },
+    {
+     "seed": 1030,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 5,
+     "seconds": 26.5,
+     "card": true
+    },
+    {
+     "seed": 1031,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 2,
+     "seconds": 18.4,
+     "card": true
+    },
+    {
+     "seed": 1032,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 5,
+     "seconds": 22.8,
+     "card": true
+    },
+    {
+     "seed": 1033,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 5,
+     "seconds": 25.1,
+     "card": true
+    },
+    {
+     "seed": 1034,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 6,
+     "seconds": 27.3,
+     "card": true
+    },
+    {
+     "seed": 1035,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 2,
+     "seconds": 26.4,
+     "card": true
+    },
+    {
+     "seed": 1036,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 6,
+     "seconds": 29.2,
+     "card": true
+    },
+    {
+     "seed": 1037,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 2,
+     "seconds": 29.6,
+     "card": true
+    },
+    {
+     "seed": 1038,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 1,
+     "seconds": 33.5,
+     "card": true
+    },
+    {
+     "seed": 1039,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 1,
+     "seconds": 20.5,
+     "card": true
+    }
+   ],
+   "win": 13,
+   "loss": 27,
+   "nearMiss": 23,
+   "quit": 0,
+   "stuck": 0,
+   "timeout": 0,
+   "winShare": 0.33,
+   "nearShareOfLosses": 0.85,
+   "avgShots": 8.4,
+   "avgShotsToWin": 7.15,
+   "avgInvalid": 4.13,
+   "avgSeconds": 25.74,
+   "endedWithoutCard": 0
+  },
+  "casual": {
+   "about": "Picks a duck and shoots it somewhere toward the goals (an allowed aim within 45 degrees of the nearest goal); one aim in three is a rough try the game may refuse. Like the random players of tune.mjs, who set the T2 numbers",
+   "patience": null,
+   "games": [
+    {
+     "seed": 1000,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 4,
+     "seconds": 35.9,
+     "card": true
+    },
+    {
+     "seed": 1001,
+     "outcome": "win",
+     "near": null,
+     "shots": 5,
+     "invalid": 1,
+     "seconds": 20.5,
+     "card": true
+    },
+    {
+     "seed": 1002,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 2,
+     "seconds": 32.1,
+     "card": true
+    },
+    {
+     "seed": 1003,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 2,
+     "seconds": 41.7,
+     "card": true
+    },
+    {
+     "seed": 1004,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 5,
+     "seconds": 42.4,
+     "card": true
+    },
+    {
+     "seed": 1005,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 1,
+     "seconds": 28.9,
+     "card": true
+    },
+    {
+     "seed": 1006,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 2,
+     "seconds": 39,
+     "card": true
+    },
+    {
+     "seed": 1007,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 2,
+     "seconds": 36.3,
+     "card": true
+    },
+    {
+     "seed": 1008,
+     "outcome": "win",
+     "near": null,
+     "shots": 4,
+     "invalid": 1,
+     "seconds": 20.6,
+     "card": true
+    },
+    {
+     "seed": 1009,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 5,
+     "seconds": 37.2,
+     "card": true
+    },
+    {
+     "seed": 1010,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 2,
+     "seconds": 32.8,
+     "card": true
+    },
+    {
+     "seed": 1011,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 3,
+     "seconds": 34.7,
+     "card": true
+    },
+    {
+     "seed": 1012,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 2,
+     "seconds": 42.7,
+     "card": true
+    },
+    {
+     "seed": 1013,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 0,
+     "seconds": 33.4,
+     "card": true
+    },
+    {
+     "seed": 1014,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 0,
+     "seconds": 36.2,
+     "card": true
+    },
+    {
+     "seed": 1015,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 2,
+     "seconds": 30.3,
+     "card": true
+    },
+    {
+     "seed": 1016,
+     "outcome": "win",
+     "near": null,
+     "shots": 9,
+     "invalid": 1,
+     "seconds": 35.9,
+     "card": true
+    },
+    {
+     "seed": 1017,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 2,
+     "seconds": 38.2,
+     "card": true
+    },
+    {
+     "seed": 1018,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 2,
+     "seconds": 40.3,
+     "card": true
+    },
+    {
+     "seed": 1019,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 2,
+     "seconds": 34.8,
+     "card": true
+    },
+    {
+     "seed": 1020,
+     "outcome": "win",
+     "near": null,
+     "shots": 6,
+     "invalid": 2,
+     "seconds": 24.1,
+     "card": true
+    },
+    {
+     "seed": 1021,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 1,
+     "seconds": 33.1,
+     "card": true
+    },
+    {
+     "seed": 1022,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 1,
+     "seconds": 33.1,
+     "card": true
+    },
+    {
+     "seed": 1023,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 1,
+     "seconds": 46.9,
+     "card": true
+    },
+    {
+     "seed": 1024,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 6,
+     "seconds": 26.5,
+     "card": true
+    },
+    {
+     "seed": 1025,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 0,
+     "seconds": 26,
+     "card": true
+    },
+    {
+     "seed": 1026,
+     "outcome": "win",
+     "near": null,
+     "shots": 5,
+     "invalid": 1,
+     "seconds": 22.3,
+     "card": true
+    },
+    {
+     "seed": 1027,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 2,
+     "seconds": 28.6,
+     "card": true
+    },
+    {
+     "seed": 1028,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 2,
+     "seconds": 32.7,
+     "card": true
+    },
+    {
+     "seed": 1029,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 4,
+     "seconds": 42.4,
+     "card": true
+    },
+    {
+     "seed": 1030,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 5,
+     "seconds": 34.6,
+     "card": true
+    },
+    {
+     "seed": 1031,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 1,
+     "seconds": 42.3,
+     "card": true
+    },
+    {
+     "seed": 1032,
+     "outcome": "win",
+     "near": null,
+     "shots": 4,
+     "invalid": 0,
+     "seconds": 16.7,
+     "card": true
+    },
+    {
+     "seed": 1033,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 1,
+     "seconds": 25.7,
+     "card": true
+    },
+    {
+     "seed": 1034,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 2,
+     "seconds": 34.7,
+     "card": true
+    },
+    {
+     "seed": 1035,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 0,
+     "seconds": 29.1,
+     "card": true
+    },
+    {
+     "seed": 1036,
+     "outcome": "win",
+     "near": null,
+     "shots": 4,
+     "invalid": 1,
+     "seconds": 18,
+     "card": true
+    },
+    {
+     "seed": 1037,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 2,
+     "seconds": 28.1,
+     "card": true
+    },
+    {
+     "seed": 1038,
+     "outcome": "win",
+     "near": null,
+     "shots": 9,
+     "invalid": 6,
+     "seconds": 40.8,
+     "card": true
+    },
+    {
+     "seed": 1039,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 1,
+     "seconds": 35.8,
+     "card": true
+    }
+   ],
+   "win": 24,
+   "loss": 16,
+   "nearMiss": 16,
+   "quit": 0,
+   "stuck": 0,
+   "timeout": 0,
+   "winShare": 0.6,
+   "nearShareOfLosses": 1,
+   "avgShots": 7.75,
+   "avgShotsToWin": 6.92,
+   "avgInvalid": 2,
+   "avgSeconds": 32.88,
+   "endedWithoutCard": 0
+  },
+  "goalHunter": {
+   "about": "Looks for an allowed shot whose first hit is a goal item; else aims roughly at the nearest goal",
+   "patience": null,
+   "games": [
+    {
+     "seed": 1000,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 7,
+     "seconds": 41.3,
+     "card": true
+    },
+    {
+     "seed": 1001,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 5,
+     "seconds": 29.8,
+     "card": true
+    },
+    {
+     "seed": 1002,
+     "outcome": "win",
+     "near": null,
+     "shots": 3,
+     "invalid": 1,
+     "seconds": 13.9,
+     "card": true
+    },
+    {
+     "seed": 1003,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 7,
+     "seconds": 42,
+     "card": true
+    },
+    {
+     "seed": 1004,
+     "outcome": "win",
+     "near": null,
+     "shots": 5,
+     "invalid": 3,
+     "seconds": 21,
+     "card": true
+    },
+    {
+     "seed": 1005,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 7,
+     "seconds": 43.8,
+     "card": true
+    },
+    {
+     "seed": 1006,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 6,
+     "seconds": 39.5,
+     "card": true
+    },
+    {
+     "seed": 1007,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 9,
+     "seconds": 45.6,
+     "card": true
+    },
+    {
+     "seed": 1008,
+     "outcome": "win",
+     "near": null,
+     "shots": 6,
+     "invalid": 4,
+     "seconds": 27.9,
+     "card": true
+    },
+    {
+     "seed": 1009,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 6,
+     "seconds": 42.3,
+     "card": true
+    },
+    {
+     "seed": 1010,
+     "outcome": "win",
+     "near": null,
+     "shots": 9,
+     "invalid": 5,
+     "seconds": 46,
+     "card": true
+    },
+    {
+     "seed": 1011,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 9,
+     "seconds": 47.5,
+     "card": true
+    },
+    {
+     "seed": 1012,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 6,
+     "seconds": 33.3,
+     "card": true
+    },
+    {
+     "seed": 1013,
+     "outcome": "win",
+     "near": null,
+     "shots": 4,
+     "invalid": 4,
+     "seconds": 25.3,
+     "card": true
+    },
+    {
+     "seed": 1014,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 5,
+     "seconds": 43.1,
+     "card": true
+    },
+    {
+     "seed": 1015,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 3,
+     "seconds": 32.9,
+     "card": true
+    },
+    {
+     "seed": 1016,
+     "outcome": "win",
+     "near": null,
+     "shots": 6,
+     "invalid": 5,
+     "seconds": 28.5,
+     "card": true
+    },
+    {
+     "seed": 1017,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 5,
+     "seconds": 33.2,
+     "card": true
+    },
+    {
+     "seed": 1018,
+     "outcome": "win",
+     "near": null,
+     "shots": 5,
+     "invalid": 3,
+     "seconds": 23,
+     "card": true
+    },
+    {
+     "seed": 1019,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 8,
+     "seconds": 41.6,
+     "card": true
+    },
+    {
+     "seed": 1020,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 8,
+     "seconds": 44.6,
+     "card": true
+    },
+    {
+     "seed": 1021,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 8,
+     "seconds": 40,
+     "card": true
+    },
+    {
+     "seed": 1022,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 9,
+     "seconds": 40.2,
+     "card": true
+    },
+    {
+     "seed": 1023,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 6,
+     "seconds": 41.7,
+     "card": true
+    },
+    {
+     "seed": 1024,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 4,
+     "seconds": 47.1,
+     "card": true
+    },
+    {
+     "seed": 1025,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 7,
+     "seconds": 32.9,
+     "card": true
+    },
+    {
+     "seed": 1026,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 7,
+     "seconds": 45.9,
+     "card": true
+    },
+    {
+     "seed": 1027,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 8,
+     "seconds": 43.6,
+     "card": true
+    },
+    {
+     "seed": 1028,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 6,
+     "seconds": 46.4,
+     "card": true
+    },
+    {
+     "seed": 1029,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 8,
+     "seconds": 43.1,
+     "card": true
+    }
+   ],
+   "win": 12,
+   "loss": 18,
+   "nearMiss": 10,
+   "quit": 0,
+   "stuck": 0,
+   "timeout": 0,
+   "winShare": 0.4,
+   "nearShareOfLosses": 0.56,
+   "avgShots": 7.87,
+   "avgShotsToWin": 6.17,
+   "avgInvalid": 5.97,
+   "avgSeconds": 37.57,
+   "endedWithoutCard": 0
+  },
+  "impatient": {
+   "about": "Shoots fast and roughly (20 degrees off) and gives up after 20 seconds",
+   "patience": 20,
+   "games": [
+    {
+     "seed": 1000,
+     "outcome": "quit",
+     "near": null,
+     "shots": 8,
+     "invalid": 5,
+     "seconds": 20.3,
+     "card": false
+    },
+    {
+     "seed": 1001,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 7,
+     "seconds": 18.8,
+     "card": true
+    },
+    {
+     "seed": 1002,
+     "outcome": "quit",
+     "near": null,
+     "shots": 8,
+     "invalid": 8,
+     "seconds": 20.3,
+     "card": false
+    },
+    {
+     "seed": 1003,
+     "outcome": "quit",
+     "near": null,
+     "shots": 8,
+     "invalid": 7,
+     "seconds": 20.2,
+     "card": false
+    },
+    {
+     "seed": 1004,
+     "outcome": "quit",
+     "near": null,
+     "shots": 8,
+     "invalid": 7,
+     "seconds": 21.8,
+     "card": false
+    },
+    {
+     "seed": 1005,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 6,
+     "seconds": 20.6,
+     "card": true
+    },
+    {
+     "seed": 1006,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 4,
+     "seconds": 15.4,
+     "card": true
+    },
+    {
+     "seed": 1007,
+     "outcome": "quit",
+     "near": null,
+     "shots": 8,
+     "invalid": 7,
+     "seconds": 22,
+     "card": false
+    },
+    {
+     "seed": 1008,
+     "outcome": "quit",
+     "near": null,
+     "shots": 5,
+     "invalid": 2,
+     "seconds": 21,
+     "card": false
+    },
+    {
+     "seed": 1009,
+     "outcome": "quit",
+     "near": null,
+     "shots": 6,
+     "invalid": 5,
+     "seconds": 20.7,
+     "card": false
+    },
+    {
+     "seed": 1010,
+     "outcome": "quit",
+     "near": null,
+     "shots": 8,
+     "invalid": 6,
+     "seconds": 21,
+     "card": false
+    },
+    {
+     "seed": 1011,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 5,
+     "seconds": 16.6,
+     "card": true
+    },
+    {
+     "seed": 1012,
+     "outcome": "quit",
+     "near": null,
+     "shots": 7,
+     "invalid": 5,
+     "seconds": 20.8,
+     "card": false
+    },
+    {
+     "seed": 1013,
+     "outcome": "quit",
+     "near": null,
+     "shots": 7,
+     "invalid": 5,
+     "seconds": 20.6,
+     "card": false
+    },
+    {
+     "seed": 1014,
+     "outcome": "quit",
+     "near": null,
+     "shots": 8,
+     "invalid": 6,
+     "seconds": 20.7,
+     "card": false
+    },
+    {
+     "seed": 1015,
+     "outcome": "quit",
+     "near": null,
+     "shots": 7,
+     "invalid": 5,
+     "seconds": 20.2,
+     "card": false
+    },
+    {
+     "seed": 1016,
+     "outcome": "quit",
+     "near": null,
+     "shots": 8,
+     "invalid": 5,
+     "seconds": 21.1,
+     "card": false
+    },
+    {
+     "seed": 1017,
+     "outcome": "quit",
+     "near": null,
+     "shots": 6,
+     "invalid": 4,
+     "seconds": 20,
+     "card": false
+    },
+    {
+     "seed": 1018,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 4,
+     "seconds": 20.4,
+     "card": true
+    },
+    {
+     "seed": 1019,
+     "outcome": "quit",
+     "near": null,
+     "shots": 8,
+     "invalid": 6,
+     "seconds": 22.4,
+     "card": false
+    },
+    {
+     "seed": 1020,
+     "outcome": "quit",
+     "near": null,
+     "shots": 8,
+     "invalid": 6,
+     "seconds": 20.7,
+     "card": false
+    },
+    {
+     "seed": 1021,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 8,
+     "seconds": 21.1,
+     "card": true
+    },
+    {
+     "seed": 1022,
+     "outcome": "win",
+     "near": null,
+     "shots": 6,
+     "invalid": 5,
+     "seconds": 13.4,
+     "card": true
+    },
+    {
+     "seed": 1023,
+     "outcome": "quit",
+     "near": null,
+     "shots": 8,
+     "invalid": 4,
+     "seconds": 21.4,
+     "card": false
+    },
+    {
+     "seed": 1024,
+     "outcome": "quit",
+     "near": null,
+     "shots": 7,
+     "invalid": 4,
+     "seconds": 22.6,
+     "card": false
+    },
+    {
+     "seed": 1025,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 5,
+     "seconds": 21.1,
+     "card": true
+    },
+    {
+     "seed": 1026,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 5,
+     "seconds": 16.3,
+     "card": true
+    },
+    {
+     "seed": 1027,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 4,
+     "seconds": 18.9,
+     "card": true
+    },
+    {
+     "seed": 1028,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 7,
+     "seconds": 20.8,
+     "card": true
+    },
+    {
+     "seed": 1029,
+     "outcome": "win",
+     "near": null,
+     "shots": 4,
+     "invalid": 2,
+     "seconds": 11.2,
+     "card": true
+    }
+   ],
+   "win": 8,
+   "loss": 4,
+   "nearMiss": 3,
+   "quit": 18,
+   "stuck": 0,
+   "timeout": 0,
+   "winShare": 0.27,
+   "nearShareOfLosses": 0.75,
+   "avgShots": 7.47,
+   "avgShotsToWin": 6.88,
+   "avgInvalid": 5.3,
+   "avgSeconds": 17.88,
+   "endedWithoutCard": 0
+  },
+  "hesitant": {
+   "about": "Thinks 5 to 8 seconds before every shot, then aims roughly; the game must simply wait",
+   "patience": null,
+   "games": [
+    {
+     "seed": 1000,
+     "outcome": "win",
+     "near": null,
+     "shots": 3,
+     "invalid": 1,
+     "seconds": 27.7,
+     "card": true
+    },
+    {
+     "seed": 1001,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 7,
+     "seconds": 77.9,
+     "card": true
+    },
+    {
+     "seed": 1002,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 8,
+     "seconds": 77.1,
+     "card": true
+    },
+    {
+     "seed": 1003,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 6,
+     "seconds": 72.8,
+     "card": true
+    },
+    {
+     "seed": 1004,
+     "outcome": "win",
+     "near": null,
+     "shots": 4,
+     "invalid": 1,
+     "seconds": 33.1,
+     "card": true
+    },
+    {
+     "seed": 1005,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 6,
+     "seconds": 69.1,
+     "card": true
+    },
+    {
+     "seed": 1006,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 4,
+     "seconds": 76.7,
+     "card": true
+    },
+    {
+     "seed": 1007,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 9,
+     "seconds": 78.3,
+     "card": true
+    },
+    {
+     "seed": 1008,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 6,
+     "seconds": 77,
+     "card": true
+    },
+    {
+     "seed": 1009,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 5,
+     "seconds": 76.1,
+     "card": true
+    },
+    {
+     "seed": 1010,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 8,
+     "seconds": 71.6,
+     "card": true
+    },
+    {
+     "seed": 1011,
+     "outcome": "win",
+     "near": null,
+     "shots": 4,
+     "invalid": 1,
+     "seconds": 32.1,
+     "card": true
+    }
+   ],
+   "win": 5,
+   "loss": 7,
+   "nearMiss": 6,
+   "quit": 0,
+   "stuck": 0,
+   "timeout": 0,
+   "winShare": 0.42,
+   "nearShareOfLosses": 0.86,
+   "avgShots": 7.5,
+   "avgShotsToWin": 5.4,
+   "avgInvalid": 5.17,
+   "avgSeconds": 64.13,
+   "endedWithoutCard": 0
+  },
+  "sloppy": {
+   "about": "Aims 30 degrees off and pulls short or long at random; many refused aims before it gets one right",
+   "patience": null,
+   "games": [
+    {
+     "seed": 1000,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 20,
+     "seconds": 29.6,
+     "card": true
+    },
+    {
+     "seed": 1001,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 11,
+     "seconds": 35.7,
+     "card": true
+    },
+    {
+     "seed": 1002,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 17,
+     "seconds": 23.2,
+     "card": true
+    },
+    {
+     "seed": 1003,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 9,
+     "seconds": 28.3,
+     "card": true
+    },
+    {
+     "seed": 1004,
+     "outcome": "win",
+     "near": null,
+     "shots": 6,
+     "invalid": 6,
+     "seconds": 20.5,
+     "card": true
+    },
+    {
+     "seed": 1005,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 16,
+     "seconds": 21.5,
+     "card": true
+    },
+    {
+     "seed": 1006,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 17,
+     "seconds": 26,
+     "card": true
+    },
+    {
+     "seed": 1007,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 10,
+     "seconds": 24.5,
+     "card": true
+    },
+    {
+     "seed": 1008,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 9,
+     "seconds": 21.3,
+     "card": true
+    },
+    {
+     "seed": 1009,
+     "outcome": "win",
+     "near": null,
+     "shots": 5,
+     "invalid": 7,
+     "seconds": 16.1,
+     "card": true
+    },
+    {
+     "seed": 1010,
+     "outcome": "win",
+     "near": null,
+     "shots": 9,
+     "invalid": 14,
+     "seconds": 25.9,
+     "card": true
+    },
+    {
+     "seed": 1011,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 19,
+     "seconds": 30.2,
+     "card": true
+    },
+    {
+     "seed": 1012,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 9,
+     "seconds": 25.5,
+     "card": true
+    },
+    {
+     "seed": 1013,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 11,
+     "seconds": 32.5,
+     "card": true
+    },
+    {
+     "seed": 1014,
+     "outcome": "win",
+     "near": null,
+     "shots": 6,
+     "invalid": 9,
+     "seconds": 19.1,
+     "card": true
+    },
+    {
+     "seed": 1015,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 15,
+     "seconds": 30.4,
+     "card": true
+    },
+    {
+     "seed": 1016,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 13,
+     "seconds": 28.9,
+     "card": true
+    },
+    {
+     "seed": 1017,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 20,
+     "seconds": 26,
+     "card": true
+    },
+    {
+     "seed": 1018,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 10,
+     "seconds": 26,
+     "card": true
+    },
+    {
+     "seed": 1019,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 11,
+     "seconds": 29.1,
+     "card": true
+    },
+    {
+     "seed": 1020,
+     "outcome": "win",
+     "near": null,
+     "shots": 9,
+     "invalid": 17,
+     "seconds": 28.1,
+     "card": true
+    },
+    {
+     "seed": 1021,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 10,
+     "seconds": 35.8,
+     "card": true
+    },
+    {
+     "seed": 1022,
+     "outcome": "loss",
+     "near": null,
+     "shots": 9,
+     "invalid": 22,
+     "seconds": 24.6,
+     "card": true
+    },
+    {
+     "seed": 1023,
+     "outcome": "win",
+     "near": null,
+     "shots": 4,
+     "invalid": 3,
+     "seconds": 12.7,
+     "card": true
+    },
+    {
+     "seed": 1024,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 13,
+     "seconds": 27.9,
+     "card": true
+    },
+    {
+     "seed": 1025,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 13,
+     "seconds": 24,
+     "card": true
+    },
+    {
+     "seed": 1026,
+     "outcome": "loss",
+     "near": "gems",
+     "shots": 9,
+     "invalid": 8,
+     "seconds": 26.8,
+     "card": true
+    },
+    {
+     "seed": 1027,
+     "outcome": "win",
+     "near": null,
+     "shots": 7,
+     "invalid": 13,
+     "seconds": 24,
+     "card": true
+    },
+    {
+     "seed": 1028,
+     "outcome": "win",
+     "near": null,
+     "shots": 5,
+     "invalid": 5,
+     "seconds": 16.5,
+     "card": true
+    },
+    {
+     "seed": 1029,
+     "outcome": "win",
+     "near": null,
+     "shots": 8,
+     "invalid": 14,
+     "seconds": 23.3,
+     "card": true
+    }
+   ],
+   "win": 17,
+   "loss": 13,
+   "nearMiss": 8,
+   "quit": 0,
+   "stuck": 0,
+   "timeout": 0,
+   "winShare": 0.57,
+   "nearShareOfLosses": 0.62,
+   "avgShots": 7.9,
+   "avgShotsToWin": 7.06,
+   "avgInvalid": 12.37,
+   "avgSeconds": 25.47,
+   "endedWithoutCard": 0
+  },
+  "expert": {
+   "about": "Plays every allowed shot ahead in a copy of the game and takes the one that clears the most (the greedy player of tune.mjs)",
+   "patience": null,
+   "games": [
+    {
+     "seed": 1000,
+     "outcome": "win",
+     "near": null,
+     "shots": 2,
+     "invalid": 0,
+     "seconds": 6,
+     "card": true
+    },
+    {
+     "seed": 1001,
+     "outcome": "win",
+     "near": null,
+     "shots": 2,
+     "invalid": 0,
+     "seconds": 6,
+     "card": true
+    },
+    {
+     "seed": 1002,
+     "outcome": "win",
+     "near": null,
+     "shots": 2,
+     "invalid": 0,
+     "seconds": 6,
+     "card": true
+    }
+   ],
+   "win": 3,
+   "loss": 0,
+   "nearMiss": 0,
+   "quit": 0,
+   "stuck": 0,
+   "timeout": 0,
+   "winShare": 1,
+   "nearShareOfLosses": null,
+   "avgShots": 2,
+   "avgShotsToWin": 2,
+   "avgInvalid": 0,
+   "avgSeconds": 6,
+   "endedWithoutCard": 0
+  }
+ }
+}
